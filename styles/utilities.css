@@ -1,0 +1,51 @@
+.transition-default {
+  transition: all var(--transition-normal);
+}
+
+.transition-fast {
+  transition: all var(--transition-fast);
+}
+
+.hover-scale {
+  transform-origin: center;
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.shadow-lg {
+  box-shadow: var(--shadow-lg);
+}
+
+.fade-in {
+  animation: fadeIn 0.45s ease;
+}
+
+.text-shadow-soft {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.backdrop-blur-soft {
+  backdrop-filter: blur(8px);
+}
+
+.content-visibility-safe {
+  content-visibility: auto;
+  contain: layout paint;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

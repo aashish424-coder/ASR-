@@ -1,0 +1,199 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--navbar-height);
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  backdrop-filter: blur(14px);
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent);
+  transition: background var(--transition-slow);
+}
+
+.nav__black {
+  background: var(--color-bg);
+}
+
+.nav__contents {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.nav__left,
+.nav__right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav__logo {
+  width: 6rem;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.nav__links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: var(--color-text-muted);
+}
+
+.nav__links li {
+  cursor: pointer;
+}
+
+.nav__links li:hover {
+  color: var(--color-text);
+}
+
+.nav__icon,
+.nav__avatar {
+  cursor: pointer;
+}
+
+.nav__avatar {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.75rem 1.6rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-normal);
+  cursor: pointer;
+  user-select: none;
+}
+
+.btn-primary {
+  background: #fff;
+  color: #000;
+}
+
+.btn-primary:hover {
+  background: #e5e5e5;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: var(--button-secondary);
+  color: var(--color-text);
+}
+
+.btn-secondary:hover {
+  background: var(--button-secondary-hover);
+}
+
+.banner {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 90vh;
+  padding-bottom: 12vh;
+  background-size: cover;
+  background-position: center;
+  color: var(--color-text);
+}
+
+.banner__contents {
+  position: relative;
+  z-index: 10;
+  max-width: 36rem;
+  padding: 2rem 1.5rem 3rem;
+}
+
+.banner__title {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 700;
+  margin: 0 0 0.75rem;
+}
+
+.banner__description {
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+
+.banner__buttons {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.banner__button {
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 0.7rem 1.15rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.banner__button.play {
+  background-color: #fff;
+  color: #000;
+}
+
+.banner__button.info {
+  background-color: var(--button-secondary);
+  color: var(--color-text);
+}
+
+.banner--fadeBottom {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 30vh;
+  background: linear-gradient(180deg, transparent, rgba(20, 20, 20, 0.75), var(--color-bg));
+}
+
+.row {
+  margin-top: 1.5rem;
+  padding: 0 1.5rem 2rem;
+}
+
+.row h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.row__posters {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.movie-card,
+.row__poster {
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  transition: transform 0.35s ease, box-shadow var(--transition-normal);
+  will-change: transform;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.movie-card:hover,
+.row__poster:hover {
+  transform: scale(1.08);
+  z-index: 20;
+  box-shadow: var(--shadow-lg);
+}
+
+.row__poster {
+  width: 220px;
+}
